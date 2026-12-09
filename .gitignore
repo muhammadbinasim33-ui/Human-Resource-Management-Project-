@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+hr_recruitment.db
+.streamlit/secrets.toml
